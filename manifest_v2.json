@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "979871789313",
+    "restype": "watchface",
+    "name": "等高线 CONTOUR DRIFT",
+    "description": "## 支持设备\n\n- 小米手环 10 / 11（含 NFC）\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## 说明\n\nCONTOUR DRIFT_等高线_黑灰地形图\n\n满屏都是弯弯绕绕的地形线, 中间一行粗像素数字看时间, 息屏只留暗灰的时间\n\n欢迎在小红书关注我 @叫我Brin就好, 我会主要在 astrobox 平台更新资源",
+    "preview": [
+      "media/03-预览-全部设备.png",
+      "media/04-预览-亮屏与息屏.png",
+      "media/05-预览-Pro.png"
+    ],
+    "icon": "media/01-图标-1比1.png",
+    "cover": "media/02-封面-3比2.png",
+    "author": [
+      {
+        "name": "brin",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "在小红书查看动态表盘",
+      "url": "https://xhslink.cn/o/8ierYJqmfrs",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift Pro.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift Pro.bin",
+      "versionCode": 0
+    },
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift RW6.bin",
+      "versionCode": 0
+    },
+    "xmrw5": {
+      "version": "0.0.0",
+      "file_name": "downloads/Contour Drift RW6.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "i18n": {
+      "en": {
+        "name": "CONTOUR DRIFT",
+        "description": "## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nCONTOUR DRIFT — black and grey topographic map\n\nWinding contour lines fill the screen; one row of chunky pixel digits in the middle tells the time. The AOD keeps only the time in dim grey.\n\nFollow me on Xiaohongshu (RedNote) @叫我Brin就好 — I mainly publish my faces on AstroBox"
+      },
+      "ja": {
+        "name": "等高線 CONTOUR DRIFT",
+        "description": "## 対応デバイス\n\n- Xiaomi Smart Band 10 / 11（NFC版含む）\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## 説明\n\nCONTOUR DRIFT — 黒とグレーの地形図\n\n画面いっぱいに曲がりくねった等高線、真ん中の太いピクセル数字で時刻を表示します。常時表示(AOD)では暗いグレーの時刻だけが残ります\n\n小紅書（RedNote）で @叫我Brin就好 をフォローしてください。文字盤は主に AstroBox で公開しています"
+      }
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
